@@ -8,8 +8,6 @@ type RouteContext = {
 };
 
 
-
-
 // GET request , fetching monitor
     export async function GET(_req: NextRequest, { params }: RouteContext) {
         try{
